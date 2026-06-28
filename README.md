@@ -4,6 +4,8 @@ A simple command-line task tracker built with TypeScript and Node.js.
 
 The app lets you add, update, delete, mark, and list tasks from the terminal. Task data is stored locally in `task.json`.
 
+Project idea from Roadmap.sh: https://roadmap.sh/projects/task-tracker
+
 ## Requirements
 
 - Node.js
